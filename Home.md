@@ -1,5 +1,7 @@
 # Welcome to the Minimal-Tachometer-Pico-RP2040 wiki!
 
+## MCP2515 PCB
+
 Before we start we must modify the MCP2515 PCB. 
 
 ![MCP2515_mod](https://github.com/cheise/Minimal-Tachometer-Pico-RP2040/assets/59045759/f46afd1a-cd95-426f-b983-8ffb8d89afbf)
