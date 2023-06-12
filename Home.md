@@ -9,7 +9,7 @@ Before we start we must modify the MCP2515 PCB.
 
 This is needed because the CAN Transreciver Chip ( TJA1050 ) run only with 5V VCC. Connect it with the VBUS Pin 40 on the Raspberry Pico. The MCP2515 Chip is 3,3V compatible. Or you change the TJA1050 Chip with a VP230 Chip, but a cut and wire is cheaper ;) The Raspberry Pico is a 3,3V MCU also the mod is required.
 
-The 16 Mhz is needed for better performance on the CANBUS with 500kps speed (HS-CAN)
+The 16 Mhz oscillating quartz is needed for better performance on the CANBUS with 500kps speed (HS-CAN)
 
 The rest of the PCB run with no problems under 3,3V VCC :)
 
