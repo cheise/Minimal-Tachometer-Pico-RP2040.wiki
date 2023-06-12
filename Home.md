@@ -15,7 +15,7 @@ The rest of the PCB run with no problems under 3,3V VCC :)
 
 ## DISPLAY
 
-In my case i use a cheap GMG12864-06D Display
+In my case i use a cheap GMG12864-06D Display ( ST7565R Chipset )
 
 ![12864-06D](https://github.com/cheise/Minimal-Tachometer-Pico-RP2040/assets/59045759/b5da50cc-5bc1-433f-ad6f-c1aa1ee1196e)
 
