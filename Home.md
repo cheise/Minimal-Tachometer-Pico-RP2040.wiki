@@ -9,4 +9,10 @@ This is needed because the CAN Transreciver Chip ( TJA1050 ) run only with 5V VC
 
 The rest of the PCB run with no problems under 3,3V VCC :)
 
+## DISPLAY
+
+In my case i use a cheap GMG12864-06D Display
+
+
+
 .... more contents comming soon ....
