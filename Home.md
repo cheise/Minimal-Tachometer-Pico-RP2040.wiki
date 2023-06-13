@@ -28,5 +28,3 @@ For the backlight i have bridging the "K" pin with VSS and the "A" pin with a 47
 
 ## Picture from inside my car:
 
-
-.... more contents comming soon ....
