@@ -26,5 +26,7 @@ For the backlight i have bridging the "K" pin with VSS and the "A" pin with a 47
 
 <img width="390" alt="Pinout_Display" src="https://github.com/cheise/Minimal-Tachometer-Pico-RP2040/assets/59045759/33eb25dc-ed88-4f7c-a78c-ce48722bbe66">
 
+## Picture from inside my car:
+
 
 .... more contents comming soon ....
