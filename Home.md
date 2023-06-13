@@ -13,6 +13,9 @@ The 16 Mhz oscillating quartz is needed for better performance on the CANBUS wit
 
 The rest of the PCB run with no problems under 3,3V VCC :)
 
+<img width="392" alt="Pinout_MCP2515" src="https://github.com/cheise/Minimal-Tachometer-Pico-RP2040/assets/59045759/b8e8c9d9-2aa9-4ef8-8565-6420e047aaeb">
+
+
 ## DISPLAY
 
 In my case i use a cheap GMG12864-06D Display ( ST7565R Chipset )
@@ -20,5 +23,8 @@ In my case i use a cheap GMG12864-06D Display ( ST7565R Chipset )
 ![12864-06D](https://github.com/cheise/Minimal-Tachometer-Pico-RP2040/assets/59045759/b5da50cc-5bc1-433f-ad6f-c1aa1ee1196e)
 
 For the backlight i have bridging the "K" pin with VSS and the "A" pin with a 47 ohm resistor to VDD.
+
+<img width="390" alt="Pinout_Display" src="https://github.com/cheise/Minimal-Tachometer-Pico-RP2040/assets/59045759/33eb25dc-ed88-4f7c-a78c-ce48722bbe66">
+
 
 .... more contents comming soon ....
