@@ -35,6 +35,7 @@ MCP2515 "H" ---> PIN 6 of the ODB2 Connector (HSCAN High)
 MCP2515 "L" ---> PIN 14 of the ODB2 Connector (HSCAN Low)
 
 
+
 ## Picture from inside my car:
 
 ![inside_car](https://github.com/cheise/Minimal-Tachometer-Pico-RP2040/assets/59045759/eebb1deb-0bc8-47f9-929c-d6d21197a6b0)
