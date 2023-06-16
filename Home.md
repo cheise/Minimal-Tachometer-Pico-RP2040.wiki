@@ -26,6 +26,14 @@ For the backlight i have bridging the "K" pin with VSS and the "A" pin with a 47
 
 <img width="390" alt="Pinout_Display" src="https://github.com/cheise/Minimal-Tachometer-Pico-RP2040/assets/59045759/33eb25dc-ed88-4f7c-a78c-ce48722bbe66">
 
+## OBD Connections
+
+The MCP2515 Board connect to the ODB2 Connector of the vehicle with 2 wires, in my case a FORD vehicle ( CAN 500 Kbps (ISO 15765-4 und SAE J2284) ):
+
+MCP2515 "H" ---> PIN 6 of the ODB2 Connector (HSCAN High)
+MCP2515 "L" ---> PIN 14 of the ODB2 Connector (HSCAN Low)
+
+
 ## Picture from inside my car:
 
 ![inside_car](https://github.com/cheise/Minimal-Tachometer-Pico-RP2040/assets/59045759/eebb1deb-0bc8-47f9-929c-d6d21197a6b0)
