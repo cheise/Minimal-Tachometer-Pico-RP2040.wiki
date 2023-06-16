@@ -31,6 +31,7 @@ For the backlight i have bridging the "K" pin with VSS and the "A" pin with a 47
 The MCP2515 Board connect to the ODB2 Connector of the vehicle with 2 wires, in my case a FORD vehicle ( CAN 500 Kbps (ISO 15765-4 und SAE J2284) ):
 
 MCP2515 "H" ---> PIN 6 of the ODB2 Connector (HSCAN High)
+
 MCP2515 "L" ---> PIN 14 of the ODB2 Connector (HSCAN Low)
 
 
