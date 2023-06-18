@@ -24,7 +24,8 @@ In my case i use a cheap GMG12864-06D Display ( ST7565R Chipset )
 
 For the backlight i have bridging the "K" pin with VSS and the "A" pin with a 47 ohm resistor to VDD.
 
-<img width="390" alt="Pinout_Display" src="https://github.com/cheise/Minimal-Tachometer-Pico-RP2040/assets/59045759/33eb25dc-ed88-4f7c-a78c-ce48722bbe66">
+<img width="398" alt="Pinout_Display" src="https://github.com/cheise/Minimal-Tachometer-Pico-RP2040/assets/59045759/f9f6a6ce-c7f0-4d7e-a488-40bfb890f341">
+
 
 ## OBD2 Connections
 
