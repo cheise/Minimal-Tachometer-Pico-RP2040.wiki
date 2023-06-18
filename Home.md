@@ -26,7 +26,7 @@ For the backlight i have bridging the "K" pin with VSS and the "A" pin with a 47
 
 You can use a I2C Display, too ( SSD1306 Display I2C 128 x 64 ). See in the sketch for more details. You must comment or uncomment the line "#define USE_I2C" in the sketch.
 
-<img width="398" alt="Pinout_Display" src="https://github.com/cheise/Minimal-Tachometer-Pico-RP2040/assets/59045759/f9f6a6ce-c7f0-4d7e-a488-40bfb890f341">
+<img width="395" alt="Pinout_Display" src="https://github.com/cheise/Minimal-Tachometer-Pico-RP2040/assets/59045759/c65b3c73-4381-486f-b855-a543103ea9fd">
 
 
 ## OBD2 Connections
